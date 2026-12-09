@@ -48,7 +48,7 @@ const EXPERTISE = [
     tag: "Material · Texture · Detail",
     description:
       "Spaces with character and purpose, composed down to the last finish and fixture.",
-    image: "/images/about-interior.png",
+    image: "/images/about-living.png",
     position: "50% 50%",
   },
   {
@@ -57,7 +57,7 @@ const EXPERTISE = [
     tag: "Flow · Atmosphere · Living",
     description:
       "A refined way of living, where every room moves with the people inside it.",
-    image: "/images/about-interior.png",
+    image: "/images/about-courtyard.png",
     position: "85% 50%",
   },
 ];
